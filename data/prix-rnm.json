@@ -1,27 +1,27 @@
 {
   "_doc": "Généré par scripts/fetch-prices.mjs — ne pas éditer à la main.",
-  "maj": "2026-12-18T12:00:22.118Z",
+  "maj": "2026-12-22T13:31:24.490Z",
   "licence": "Licence ouverte FranceAgriMer — source : RNM, https://rnm.franceagrimer.fr",
   "produits": {
     "citron": {
       "bio": {
-        "prix": 3.49,
+        "prix": 3.32,
         "unite": "kg",
-        "variation": 0.06,
+        "variation": -0.17,
         "nb_cotations": 1,
         "libelles": [
           "CITRON U.E. biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "clementine": {
       "supermarche": {
-        "prix": 4.16,
+        "prix": 4.64,
         "unite": "kg",
-        "variation": -0.38,
+        "variation": 0.35,
         "nb_cotations": 4,
         "libelles": [
           "CLÉMENTINE Corse cal 1-2 vrac",
@@ -29,144 +29,143 @@
           "CLÉMENTINE Corse cdt",
           "CLÉMENTINE hors Fr. vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
         "prix": 5.25,
         "unite": "kg",
-        "variation": -0.11,
+        "variation": 0,
         "nb_cotations": 2,
         "libelles": [
           "CLÉMENTINE Corse feuille biologique (le kg)",
           "CLÉMENTINE U.E. biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "coing": {
       "bio": {
-        "prix": 4.84,
+        "prix": 4.74,
         "unite": "kg",
-        "variation": 0.37,
+        "variation": -0.1,
         "nb_cotations": 1,
         "libelles": [
           "COING France biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "kiwi": {
       "supermarche": {
-        "prix": 4.47,
+        "prix": 4.2,
         "unite": "kg",
-        "variation": -0.17,
-        "nb_cotations": 2,
+        "variation": null,
+        "nb_cotations": 1,
         "libelles": [
-          "KIWI vert UE (hors Fr.) barq.750g",
-          "KIWI vert UE (hors Fr.) cdt 1kg"
+          "KIWI vert France cdt 1kg"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 9.11,
+        "prix": 8.24,
         "unite": "kg",
-        "variation": -0.29,
+        "variation": -0.86,
         "nb_cotations": 2,
         "libelles": [
           "KIWI Gold France biologique (le kg)",
           "KIWI Hayward France biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "noisette": {
       "bio": {
-        "prix": 13.6,
+        "prix": 14.37,
         "unite": "kg",
-        "variation": -0.78,
+        "variation": 0.77,
         "nb_cotations": 1,
         "libelles": [
           "NOISETTE France biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "noix": {
       "supermarche": {
-        "prix": 6.11,
+        "prix": 6.01,
         "unite": "kg",
-        "variation": 0.2,
+        "variation": -0.1,
         "nb_cotations": 2,
         "libelles": [
           "NOIX sans label France sac 1kg",
           "NOIX sans label France vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 9.26,
+        "prix": 9.18,
         "unite": "kg",
-        "variation": 0.04,
+        "variation": -0.08,
         "nb_cotations": 1,
         "libelles": [
           "NOIX France biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "orange": {
       "supermarche": {
-        "prix": 2.65,
+        "prix": 2.47,
         "unite": "kg",
-        "variation": 0,
+        "variation": -0.18,
         "nb_cotations": 1,
         "libelles": [
           "ORANGE hors Fr. vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 2.64,
+        "prix": 2.55,
         "unite": "kg",
-        "variation": -0.12,
+        "variation": -0.09,
         "nb_cotations": 1,
         "libelles": [
           "ORANGE U.E. biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "pamplemousse": {
       "bio": {
-        "prix": 2.14,
+        "prix": 2.18,
         "unite": "pièce",
-        "variation": -0.04,
+        "variation": 0.04,
         "nb_cotations": 1,
         "libelles": [
           "POMELOS U.E. biologique vendu à la pièce (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
@@ -174,37 +173,37 @@
       "supermarche": {
         "prix": 3.78,
         "unite": "kg",
-        "variation": 0.23,
+        "variation": 0.06,
         "nb_cotations": 3,
         "libelles": [
           "POIRE Conférence France vrac",
           "POIRE Doyenne du comice France vrac",
           "POIRE Williams verte France vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 4.32,
+        "prix": 4.35,
         "unite": "kg",
-        "variation": 0,
+        "variation": 0.03,
         "nb_cotations": 3,
         "libelles": [
           "POIRE autres variétés France biologique (le kg)",
           "POIRE Conférence France biologique (le kg)",
           "POIRE Williams France biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "pomme": {
       "supermarche": {
-        "prix": 2.76,
+        "prix": 2.82,
         "unite": "kg",
-        "variation": -0.04,
+        "variation": 0.04,
         "nb_cotations": 10,
         "libelles": [
           "POMME Bicolore France sachet",
@@ -216,124 +215,124 @@
           "POMME Granny smith France 136/180g vrac",
           "POMME Granny smith France +170g vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 3.4,
+        "prix": 3.39,
         "unite": "kg",
-        "variation": 0.03,
+        "variation": 0.01,
         "nb_cotations": 3,
         "libelles": [
           "POMME autres variétés France biologique (le kg)",
           "POMME Bicolore France biologique (le kg)",
           "POMME Golden France biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "ail": {
       "supermarche": {
-        "prix": 11.55,
+        "prix": 11.49,
         "unite": "kg",
-        "variation": -0.01,
+        "variation": -0.06,
         "nb_cotations": 1,
         "libelles": [
           "AIL blanc sec France vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 15.77,
+        "prix": 15.8,
         "unite": "kg",
-        "variation": -0.5,
+        "variation": 0.03,
         "nb_cotations": 1,
         "libelles": [
-          "AIL blanc sec France biologique (le kg)"
+          "AIL blanc sec France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "aubergine": {
       "supermarche": {
-        "prix": 2.79,
+        "prix": 2.96,
         "unite": "kg",
         "variation": 0.17,
         "nb_cotations": 1,
         "libelles": [
           "AUBERGINE violette hors Fr. vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 4.17,
+        "prix": 4.12,
         "unite": "kg",
-        "variation": 0.04,
+        "variation": -0.05,
         "nb_cotations": 1,
         "libelles": [
-          "AUBERGINE longue-violette U.E. biologique (le kg)"
+          "AUBERGINE longue-violette U.E. biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "betterave": {
       "bio": {
-        "prix": 3.39,
+        "prix": 3.41,
         "unite": "kg",
-        "variation": -0.07,
+        "variation": 0.02,
         "nb_cotations": 1,
         "libelles": [
-          "BETTERAVE ROUGE ronde crue France biologique (le kg)"
+          "BETTERAVE ROUGE ronde crue France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "blette": {
       "bio": {
-        "prix": 4.17,
+        "prix": 4.24,
         "unite": "kg",
-        "variation": 0.16,
+        "variation": 0.07,
         "nb_cotations": 1,
         "libelles": [
-          "BETTE France biologique (le kg)"
+          "BETTE France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "brocoli": {
       "bio": {
-        "prix": 5.43,
+        "prix": 5.11,
         "unite": "kg",
-        "variation": 0.3,
+        "variation": -0.32,
         "nb_cotations": 1,
         "libelles": [
-          "CHOU Brocoli France biologique (le kg)"
+          "CHOU Brocoli France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "carotte": {
       "supermarche": {
-        "prix": 1.7,
+        "prix": 1.73,
         "unite": "kg",
-        "variation": 0.06,
+        "variation": 0,
         "nb_cotations": 4,
         "libelles": [
           "CAROTTE France lavée sachet 1,5 kg",
@@ -341,157 +340,157 @@
           "CAROTTE France lavée sachet 2kg",
           "CAROTTE France lavée vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 3.34,
+        "prix": 3.31,
         "unite": "kg",
-        "variation": 0.03,
+        "variation": -0.03,
         "nb_cotations": 2,
         "libelles": [
-          "CAROTTE France lavée biologique (le kg)",
-          "CAROTTE France non lavée biologique (le kg)"
+          "CAROTTE France lavée biologique",
+          "CAROTTE France non lavée biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "celeri_branche": {
       "bio": {
-        "prix": 4.06,
+        "prix": 3.9,
         "unite": "kg",
-        "variation": 0.05,
+        "variation": -0.16,
         "nb_cotations": 1,
         "libelles": [
-          "CÉLERI-BRANCHE France biologique (le kg)"
+          "CÉLERI-BRANCHE France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "celeri_rave": {
       "bio": {
-        "prix": 4.52,
+        "prix": 4.47,
         "unite": "kg",
-        "variation": 0,
+        "variation": -0.05,
         "nb_cotations": 1,
         "libelles": [
-          "CÉLERI-RAVE France biologique (le kg)"
+          "CÉLERI-RAVE France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "champignon_de_paris": {
       "bio": {
-        "prix": 12.65,
+        "prix": 12.21,
         "unite": "kg",
-        "variation": 0.29,
+        "variation": -0.44,
         "nb_cotations": 1,
         "libelles": [
-          "CHAMPIGNON DE PARIS France biologique (le kg)"
+          "CHAMPIGNON DE PARIS France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "chou_blanc": {
       "bio": {
-        "prix": 3.32,
+        "prix": 3.33,
         "unite": "pièce",
-        "variation": -0.16,
+        "variation": 0.01,
         "nb_cotations": 1,
         "libelles": [
           "CHOU blanc France biologique vendu à la pièce (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "chou_rouge": {
       "bio": {
-        "prix": 3.42,
+        "prix": 3.35,
         "unite": "pièce",
-        "variation": -0.05,
+        "variation": -0.07,
         "nb_cotations": 1,
         "libelles": [
           "CHOU rouge France biologique vendu à la pièce (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "chou_de_bruxelles": {
       "bio": {
-        "prix": 11.86,
+        "prix": 11.94,
         "unite": "kg",
-        "variation": -0.86,
+        "variation": 0.08,
         "nb_cotations": 1,
         "libelles": [
-          "CHOU DE BRUXELLES France biologique (le kg)"
+          "CHOU DE BRUXELLES France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "chou_fleur": {
       "supermarche": {
-        "prix": 3.08,
+        "prix": 3.28,
         "unite": "pièce",
-        "variation": 0.01,
+        "variation": 0.2,
         "nb_cotations": 1,
         "libelles": [
           "CHOU FLEUR France (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 4.05,
+        "prix": 4.14,
         "unite": "pièce",
-        "variation": 0.04,
+        "variation": 0.09,
         "nb_cotations": 1,
         "libelles": [
           "CHOU FLEUR France couronné biologique (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "concombre": {
       "supermarche": {
-        "prix": 1.53,
+        "prix": 1.6,
         "unite": "pièce",
-        "variation": 0.24,
+        "variation": 0.07,
         "nb_cotations": 1,
         "libelles": [
           "CONCOMBRE hors Fr. (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 2.02,
+        "prix": 1.92,
         "unite": "pièce",
-        "variation": -0.02,
+        "variation": 0.09,
         "nb_cotations": 1,
         "libelles": [
-          "CONCOMBRE U.E. biologique (la pièce)"
+          "CONCOMBRE hors Fr. biologique (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
@@ -499,121 +498,121 @@
       "bio": {
         "prix": 2.65,
         "unite": "kg",
-        "variation": -0.03,
+        "variation": 0,
         "nb_cotations": 1,
         "libelles": [
-          "COURGE Butternut France biologique (le kg)"
+          "COURGE Butternut France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "courge_potimarron": {
       "supermarche": {
-        "prix": 2.21,
+        "prix": 2.35,
         "unite": "pièce",
-        "variation": -0.15,
+        "variation": 0.14,
         "nb_cotations": 1,
         "libelles": [
           "COURGE Potimarron France (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
         "prix": 2.53,
         "unite": "kg",
-        "variation": 0.04,
+        "variation": 0,
         "nb_cotations": 1,
         "libelles": [
-          "COURGE Potimarron France biologique (le kg)"
+          "COURGE Potimarron France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "courgette": {
       "supermarche": {
-        "prix": 2.88,
+        "prix": 3,
         "unite": "kg",
-        "variation": 0.58,
+        "variation": 0.12,
         "nb_cotations": 2,
         "libelles": [
           "COURGETTE longue verte hors Fr. filet 1kg",
           "COURGETTE longue verte hors Fr. vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 4.65,
+        "prix": 4.58,
         "unite": "kg",
-        "variation": 0.18,
+        "variation": -0.07,
         "nb_cotations": 1,
         "libelles": [
-          "COURGETTE verte U.E. biologique (le kg)"
+          "COURGETTE verte U.E. biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "echalote": {
       "bio": {
-        "prix": 5.8,
+        "prix": 5.92,
         "unite": "kg",
-        "variation": -0.02,
+        "variation": 0.12,
         "nb_cotations": 1,
         "libelles": [
-          "ÉCHALOTE France biologique (le kg)"
+          "ÉCHALOTE France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "endive": {
       "supermarche": {
-        "prix": 3.94,
+        "prix": 3.97,
         "unite": "kg",
-        "variation": 0.14,
+        "variation": 0.04,
         "nb_cotations": 2,
         "libelles": [
           "ENDIVE France sachet 1kg",
           "ENDIVE France vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 9.27,
+        "prix": 9.82,
         "unite": "kg",
-        "variation": 0.09,
+        "variation": 0.55,
         "nb_cotations": 1,
         "libelles": [
-          "ENDIVE France biologique (le kg)"
+          "ENDIVE France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "epinard": {
       "bio": {
-        "prix": 7,
+        "prix": 6.66,
         "unite": "kg",
-        "variation": 0.16,
+        "variation": -0.34,
         "nb_cotations": 1,
         "libelles": [
-          "ÉPINARD France feuille biologique (le kg)"
+          "ÉPINARD France feuille biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
@@ -621,35 +620,35 @@
       "bio": {
         "prix": 4.86,
         "unite": "kg",
-        "variation": 0.18,
+        "variation": 0,
         "nb_cotations": 1,
         "libelles": [
-          "FENOUIL France biologique (le kg)"
+          "FENOUIL France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "laitue": {
       "supermarche": {
-        "prix": 1.4,
+        "prix": 1.43,
         "unite": "pièce",
-        "variation": -0.06,
+        "variation": 0.05,
         "nb_cotations": 3,
         "libelles": [
           "LAITUE Batavia France (la pièce)",
           "LAITUE Feuille de chêne France (la pièce)",
           "LAITUE pommée France (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 1.59,
+        "prix": 1.6,
         "unite": "pièce",
-        "variation": 0.02,
+        "variation": 0.01,
         "nb_cotations": 4,
         "libelles": [
           "LAITUE Batavia France biologique (la pièce)",
@@ -657,125 +656,125 @@
           "LAITUE Feuille de chêne rouge France biologique (la pièce)",
           "LAITUE pommée France biologique (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "navet": {
       "bio": {
-        "prix": 4.17,
+        "prix": 4.2,
         "unite": "kg",
-        "variation": 0.07,
+        "variation": 0.04,
         "nb_cotations": 2,
         "libelles": [
-          "NAVET jaune France biologique (le kg)",
-          "NAVET rond violet France biologique (le kg)"
+          "NAVET jaune France biologique",
+          "NAVET rond violet France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "oignon": {
       "supermarche": {
-        "prix": 2.45,
+        "prix": 2.56,
         "unite": "kg",
-        "variation": 0.07,
+        "variation": 0.11,
         "nb_cotations": 1,
         "libelles": [
           "OIGNON jaune France filet 1kg"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 3.26,
+        "prix": 3.25,
         "unite": "kg",
-        "variation": -0.02,
+        "variation": -0.01,
         "nb_cotations": 2,
         "libelles": [
-          "OIGNON jaune France biologique (le kg)",
-          "OIGNON rouge France biologique (le kg)"
+          "OIGNON jaune France biologique",
+          "OIGNON rouge France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "panais": {
       "bio": {
-        "prix": 4.34,
+        "prix": 4.32,
         "unite": "kg",
-        "variation": -0.01,
+        "variation": -0.02,
         "nb_cotations": 1,
         "libelles": [
-          "PANAIS France biologique (le kg)"
+          "PANAIS France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "poireau": {
       "supermarche": {
-        "prix": 2.42,
+        "prix": 2.6,
         "unite": "kg",
-        "variation": -0.28,
+        "variation": 0.18,
         "nb_cotations": 2,
         "libelles": [
           "POIREAU France entier botte 1kg",
           "POIREAU France entier vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 4.52,
+        "prix": 4.46,
         "unite": "kg",
-        "variation": -0.01,
+        "variation": -0.06,
         "nb_cotations": 1,
         "libelles": [
-          "POIREAU France biologique (le kg)"
+          "POIREAU France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "poivron": {
       "supermarche": {
-        "prix": 4.85,
+        "prix": 5.31,
         "unite": "kg",
-        "variation": 0.08,
+        "variation": 0.46,
         "nb_cotations": 1,
         "libelles": [
           "POIVRON vert carré France vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 5.71,
+        "prix": 5.63,
         "unite": "kg",
-        "variation": -0.34,
+        "variation": -0.08,
         "nb_cotations": 1,
         "libelles": [
-          "POIVRON France biologique (le kg)"
+          "POIVRON France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "pomme_de_terre": {
       "supermarche": {
-        "prix": 1.41,
+        "prix": 1.53,
         "unite": "kg",
-        "variation": -0.04,
+        "variation": 0.05,
         "nb_cotations": 7,
         "libelles": [
           "POMME DE TERRE de conservation France lavée sac 10kg",
@@ -786,239 +785,239 @@
           "POMME DE TERRE vapeur ou rissolée de conservation France filet 2,5kg",
           "POMME DE TERRE vapeur ou rissolée de conservation France filet 2kg"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
         "prix": 2.26,
         "unite": "kg",
-        "variation": 0.03,
+        "variation": 0,
         "nb_cotations": 1,
         "libelles": [
-          "POMME DE TERRE de conservation France biologique (le kg)"
+          "POMME DE TERRE de conservation France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "tomate": {
       "supermarche": {
-        "prix": 4.04,
+        "prix": 4.14,
         "unite": "kg",
-        "variation": 0.11,
+        "variation": 0.15,
         "nb_cotations": 3,
         "libelles": [
           "TOMATE côtelée rouge France vrac",
           "TOMATE ronde rouge France 77-82 ou 82-102mm vrac",
           "TOMATE ronde rouge France grappe vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 5.97,
+        "prix": 7.08,
         "unite": "kg",
-        "variation": -0.03,
+        "variation": -0.86,
         "nb_cotations": 1,
         "libelles": [
-          "TOMATE ronde France grappe biologique (le kg)"
+          "TOMATE ronde ou ronde grappe France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "topinambour": {
       "bio": {
-        "prix": 4.7,
+        "prix": 4.45,
         "unite": "kg",
-        "variation": -0.09,
+        "variation": -0.25,
         "nb_cotations": 1,
         "libelles": [
-          "TOPINAMBOUR France biologique (le kg)"
+          "TOPINAMBOUR France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "banane": {
       "supermarche": {
-        "prix": 1.98,
+        "prix": 1.87,
         "unite": "kg",
-        "variation": 0.16,
+        "variation": -0.11,
         "nb_cotations": 1,
         "libelles": [
           "BANANE France vrac"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 2.1,
+        "prix": 2.11,
         "unite": "kg",
-        "variation": 0.02,
+        "variation": 0.01,
         "nb_cotations": 1,
         "libelles": [
           "BANANE Import biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "grenade": {
       "bio": {
-        "prix": 6.72,
+        "prix": 6.66,
         "unite": "kg",
-        "variation": -0.53,
+        "variation": -0.06,
         "nb_cotations": 1,
         "libelles": [
           "GRENADE France biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "kaki": {
       "bio": {
-        "prix": 5.3,
+        "prix": 5.48,
         "unite": "kg",
-        "variation": 0.27,
+        "variation": 0.18,
         "nb_cotations": 1,
         "libelles": [
           "KAKI France biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "patate_douce": {
       "bio": {
-        "prix": 4.54,
+        "prix": 4.43,
         "unite": "kg",
-        "variation": -0.12,
+        "variation": -0.11,
         "nb_cotations": 1,
         "libelles": [
-          "PATATE DOUCE France biologique (le kg)"
+          "PATATE DOUCE France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "chou_chinois": {
       "bio": {
-        "prix": 5.17,
+        "prix": 5.37,
         "unite": "kg",
-        "variation": 0.01,
+        "variation": 0.2,
         "nb_cotations": 1,
         "libelles": [
-          "CHOU Chinois France biologique (le kg)"
+          "CHOU Chinois France biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "ananas": {
       "supermarche": {
-        "prix": 2.41,
+        "prix": 2.59,
         "unite": "pièce",
-        "variation": 0.01,
+        "variation": 0.18,
         "nb_cotations": 1,
         "libelles": [
           "ANANAS standard (hors Victoria) (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 3.36,
+        "prix": 3.34,
         "unite": "pièce",
-        "variation": -0.12,
+        "variation": -0.02,
         "nb_cotations": 1,
         "libelles": [
           "ANANAS Import biologique vendu à la pièce (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "mangue": {
       "bio": {
-        "prix": 2.88,
+        "prix": 2.89,
         "unite": "pièce",
-        "variation": 0.17,
+        "variation": 0.01,
         "nb_cotations": 1,
         "libelles": [
           "MANGUE U.E. biologique (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "avocat": {
       "supermarche": {
-        "prix": 0.97,
+        "prix": 1.02,
         "unite": "pièce",
-        "variation": -0.06,
+        "variation": 0.06,
         "nb_cotations": 2,
         "libelles": [
           "AVOCAT hors Fr. filet (la pièce)",
           "AVOCAT hors Fr. vrac (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en grande surface (TTC)"
       },
       "bio": {
-        "prix": 1.83,
+        "prix": 1.68,
         "unite": "pièce",
-        "variation": 0.03,
+        "variation": -0.15,
         "nb_cotations": 1,
         "libelles": [
           "AVOCAT Hass U.E. biologique vendu à la pièce (la pièce)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "fruit_de_la_passion": {
       "bio": {
-        "prix": 24.61,
+        "prix": 24.19,
         "unite": "kg",
-        "variation": 3.5,
+        "variation": -0.42,
         "nb_cotations": 1,
         "libelles": [
           "FRUIT DE LA PASSION Import biologique (le kg)"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     },
     "gingembre": {
       "bio": {
-        "prix": 10.46,
+        "prix": 10.55,
         "unite": "kg",
-        "variation": 0.04,
+        "variation": 0.09,
         "nb_cotations": 1,
         "libelles": [
-          "GINGEMBRE Import biologique (le kg)"
+          "GINGEMBRE Import biologique"
         ],
-        "date": "2026-12-07",
-        "periode": "semaine 50-2026",
+        "date": "2026-12-14",
+        "periode": "semaine 51-2026",
         "source": "RNM FranceAgriMer — prix de détail en magasins bio (TTC)"
       }
     }
